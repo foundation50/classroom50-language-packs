@@ -3105,7 +3105,7 @@
       "finishHint": "Gönderim yeni öğrencilere kapatıldı, ancak bazı depolar henüz salt okunur değil. Yalnızca onları yeniden denemek için kapatmayı tamamlayın. Bu, gönderimi yeniden açmaz.",
       "flagError": "Gönderim penceresi güncellenemedi, bu yüzden hiçbir depo değiştirilmedi. Tekrar deneyin.",
       "menuLabel": "Gönderimi kapat",
-      "menuTitle": "Gönderim penceresini kapat: yeni öğrencilerin kabul etmesini engelle ve her öğrencinin deposunu salt okunur yap",
+      "menuTitle": "Gönderim penceresini kapat: yeni öğrencilerin kabul etmesini engelle ve her ödev deposunu salt okunur yap",
       "noRepos": "Bu ödevi henüz kabul eden öğrenci yok. Kapatma yine de yeni öğrencilerin kabul etmesini engeller.",
       "progress": "{{total}} depodan {{processed}} tanesi güncellendi",
       "reopenApply": "Gönderimi yeniden aç",
@@ -3128,7 +3128,27 @@
       "title": "Gönderimi kapat",
       "warning_one": "Bu, herhangi bir yeni öğrencinin kabul etmesini engeller ve {{count}} öğrencinin kendi deposundaki rolünü okuma (pull) olarak ayarlar. Mevcut çalışma korunur ancak siz yeniden açana kadar salt okunur olur.",
       "warning_other": "Bu, herhangi bir yeni öğrencinin kabul etmesini engeller ve {{count}} öğrencinin kendi deposundaki rolünü okuma (pull) olarak ayarlar. Mevcut çalışma korunur ancak siz yeniden açana kadar salt okunur olur.",
-      "working": "Depolar güncelleniyor"
+      "working": "Depolar güncelleniyor",
+      "keptRole": "GitHub mevcut rolü korudu ({{effective}}).",
+      "keptRoleMembers": "GitHub, {{members}} için mevcut rolü korudu.",
+      "noReposGroup": "Henüz bu ödev için deposu olan bir grup yok. Kapatmak yine de yeni öğrencilerin kabul etmesini engeller.",
+      "notAppliedHint": {
+        "admin": "Depo yöneticisi ya da oluşturucu rolü",
+        "lead": "Yukarıda listelenen öğrencilerin hâlâ yazma erişimi var. GitHub, kapatmanın düşüremeyeceği daha yüksek bir rolü korudu. Bu, şunlardan birinden geliyor:",
+        "leadGroup": "Yukarıda adı geçen üyelerin hâlâ yazma erişimi var. GitHub, kapatmanın düşüremeyeceği daha yüksek bir rolü korudu. Bu, şunlardan birinden geliyor:",
+        "next": "O rolü veya izni kaldırın ya da depoyu devredin. Ardından depoyu okumaya ayarlamak için <b>Öğrenci depo erişimini güncelle</b>'yi kullanın.",
+        "nextGroup": "O rolü veya izni kaldırın ya da depoyu devredin. Ardından GitHub'daki deponun <b>İş birlikçiler ve takımlar</b> ayarlarından üyenin rolünü okumaya ayarlayın.",
+        "owner": "Bir kuruluş sahibi rolü",
+        "team": "Yazma yetkisi veren bir takım ya da kuruluş temel izni"
+      },
+      "reopenSubtitleGroup_one": "Yeni öğrencilerin kabul etmesine izin verir ve {{count}} grubun deposu için yazma erişimini geri getirir.",
+      "reopenSubtitleGroup_other": "Yeni öğrencilerin kabul etmesine izin verir ve {{count}} grubun depoları için yazma erişimini geri getirir.",
+      "reopenWarningGroup_one": "Bu, yeni kabulleri yeniden mümkün kılar ve {{count}} grubun deposu için yazma erişimini geri getirir.",
+      "reopenWarningGroup_other": "Bu, yeni kabulleri yeniden mümkün kılar ve {{count}} grubun depoları için yazma erişimini geri getirir.",
+      "subtitleGroup_one": "Yeni öğrencilerin kabul etmesini engeller ve {{count}} grubun deposunu salt okunur yapar.",
+      "subtitleGroup_other": "Yeni öğrencilerin kabul etmesini engeller ve {{count}} grubun depolarını salt okunur yapar.",
+      "warningGroup_one": "Bu, herhangi yeni bir öğrencinin kabul etmesini engeller ve {{count}} grubun deposunda her üyenin rolünü okuma (pull) olarak ayarlar. Mevcut çalışma korunur ancak yeniden açana kadar salt okunur hâle gelir.",
+      "warningGroup_other": "Bu, herhangi yeni bir öğrencinin kabul etmesini engeller ve {{count}} grubun depolarında her üyenin rolünü okuma (pull) olarak ayarlar. Mevcut çalışma korunur ancak yeniden açana kadar salt okunur hâle gelir."
     },
     "closedNotice": "Gönderimler kapalı. Yeni öğrenciler bu ödevi kabul edemez. Buradan kapattığınızda, kabul etmiş öğrencilerin depoları salt okunur olarak ayarlanır; mevcut çalışma korunur. Gönderimlere yeniden izin vermek için İşlemler menüsünden yeniden açın.",
     "rowAutograde": {
@@ -3804,7 +3824,7 @@
         "loading": "Katkıda bulunanlar yükleniyor",
         "needsAdmin": "Bu deponun katkıda bulunanlarını değiştirmek için üzerinde admin erişimine ihtiyacınız var.",
         "newRole": "Yeni katkıda bulunan için rol",
-        "notApplied": "GitHub mevcut rolü ({{effective}}) korudu. Bir depo oluşturucusu, yönetici düzeyinin altına düşürülemez. Öğrenciden kendi erişimini düşürmesini isteyin veya depo sahipliğini devredin.",
+        "notApplied": "GitHub mevcut rolü korudu ({{effective}}). Daha yüksek bir yetki hâlâ geçerli: bir kuruluş sahibi ya da depo oluşturucu rolü veya bir takım ya da temel izin. O yetkiyi kaldırın ya da depoyu devredin, ardından rolü yeniden ayarlayın.",
         "removeUser": "{{username}} kullanıcısını kaldır",
         "roleFor": "{{username}} için rol",
         "save": "Erişimi güncelle",
@@ -3812,7 +3832,9 @@
         "saved": "Erişim güncellendi.",
         "studentBadge": "Öğrenci",
         "title": "Depo erişimini yönet",
-        "viewRepoNamed": "{{name}} deposunu görüntüle"
+        "viewRepoNamed": "{{name}} deposunu görüntüle",
+        "notAppliedMembers": "GitHub, {{members}} için mevcut rolü korudu. Daha yüksek bir yetki hâlâ geçerli: bir kuruluş sahibi ya da depo oluşturucu rolü veya bir takım ya da temel izin. O yetkiyi kaldırın ya da depoyu devredin, ardından rolü yeniden ayarlayın.",
+        "teamMissing": "Grubun takımı bulunamadı, bu yüzden bu depo değiştirilmedi. Sayfayı yeniden yükleyip tekrar deneyin."
       }
     },
     "groupTeamMembers": {

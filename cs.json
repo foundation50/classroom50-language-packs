@@ -2996,7 +2996,7 @@
       "finishHint": "Odevzdávání je pro nové studenty uzavřeno, ale některé repozitáře ještě nejsou jen pro čtení. Dokončete uzavření pro opakování jen u těchto. Odevzdávání se tím znovu neotevře.",
       "flagError": "Okno pro odevzdávání nešlo aktualizovat, takže žádné repozitáře nebyly změněny. Zkuste to znovu.",
       "menuLabel": "Uzavřít odevzdávání",
-      "menuTitle": "Uzavřít okno pro odevzdávání: zablokovat přijetí novými studenty a nastavit každý studentský repozitář jen pro čtení",
+      "menuTitle": "Uzavřít okno pro odevzdávání: zablokovat nové studenty v přijímání a nastavit všechny repozitáře úkolu jako jen pro čtení",
       "noRepos": "Tento assignment zatím žádný student nepřijal. Uzavření přesto zablokuje přijetí novými studenty.",
       "progress": "Aktualizováno {{processed}} z {{total}}",
       "reopenApply": "Znovu otevřít odevzdávání",
@@ -3019,7 +3019,27 @@
       "title": "Uzavřít odevzdávání",
       "warning_one": "Tímto se zablokuje přijetí jakémukoli novému studentovi a nastaví se role {{count}} studenta na jeho vlastním repozitáři na čtení (pull). Existující práce je zachována, ale stane se pouze pro čtení, dokud znovu neotevřete.",
       "warning_other": "Tímto se zablokuje přijetí jakémukoli novému studentovi a nastaví se role {{count}} studentů na jejich vlastních repozitářích na čtení (pull). Existující práce je zachována, ale stane se pouze pro čtení, dokud znovu neotevřete.",
-      "working": "Aktualizace repozitářů"
+      "working": "Aktualizace repozitářů",
+      "keptRole": "GitHub zachoval stávající roli ({{effective}}).",
+      "keptRoleMembers": "GitHub zachoval stávající roli pro {{members}}.",
+      "noReposGroup": "Žádná skupina pro tento úkol zatím nemá repozitář. Uzavření stále zablokuje nové studenty v přijímání.",
+      "notAppliedHint": {
+        "admin": "Role administrátora nebo tvůrce repozitáře",
+        "lead": "Studenti uvedení výše mají stále zápisový přístup. GitHub zachoval vyšší roli, kterou uzavření nemůže snížit. Pochází z jednoho z následujících:",
+        "leadGroup": "Výše uvedení členové mají stále zápisový přístup. GitHub zachoval vyšší roli, kterou uzavření nemůže snížit. Pochází z jednoho z následujících:",
+        "next": "Odeberte danou roli nebo oprávnění, případně repozitář převeďte. Poté pomocí možnosti <b>Aktualizovat přístup k repozitáři studenta</b> nastavte repozitář na čtení.",
+        "nextGroup": "Odeberte danou roli nebo oprávnění, případně repozitář převeďte. Poté v nastavení repozitáře <b>Spolupracovníci a týmy</b> na GitHubu nastavte roli člena na čtení.",
+        "owner": "Role vlastníka organizace",
+        "team": "Oprávnění týmu nebo základní oprávnění organizace, které uděluje zápis"
+      },
+      "reopenSubtitleGroup_one": "Umožní novým studentům přijímat úkol a obnoví zápisový přístup pro repozitář {{count}} skupiny.",
+      "reopenSubtitleGroup_other": "Umožní novým studentům přijímat úkol a obnoví zápisový přístup pro repozitáře {{count}} skupin.",
+      "reopenWarningGroup_one": "Tím znovu povolíte přijímání úkolu a obnovíte zápisový přístup pro repozitář {{count}} skupiny.",
+      "reopenWarningGroup_other": "Tím znovu povolíte přijímání úkolu a obnovíte zápisový přístup pro repozitáře {{count}} skupin.",
+      "subtitleGroup_one": "Zablokuje nové studenty v přijímání a nastaví repozitář {{count}} skupiny jako jen pro čtení.",
+      "subtitleGroup_other": "Zablokuje nové studenty v přijímání a nastaví repozitáře {{count}} skupin jako jen pro čtení.",
+      "warningGroup_one": "Tím zablokujete přijímání úkolu všem novým studentům a nastavíte roli každého člena na repozitáři {{count}} skupiny na čtení (pull). Stávající práce zůstane zachována, ale bude jen pro čtení, dokud úkol znovu neotevřete.",
+      "warningGroup_other": "Tím zablokujete přijímání úkolu všem novým studentům a nastavíte roli každého člena na repozitářích {{count}} skupin na čtení (pull). Stávající práce zůstane zachována, ale bude jen pro čtení, dokud úkol znovu neotevřete."
     },
     "closedNotice": "Odevzdávání je uzavřeno. Noví studenti nemohou tuto úlohu přijmout. Když uzavřete odsud, repozitáře studentů, kteří již přijali, se nastaví jako pouze pro čtení; existující práce je zachována. Znovu ji otevřete z nabídky Akce, chcete-li odevzdávání opět povolit.",
     "rowAutograde": {
@@ -3640,7 +3660,7 @@
         "loading": "Načítají se spolupracovníci",
         "needsAdmin": "Ke změně spolupracovníků tohoto repozitáře potřebujete přístup admin.",
         "newRole": "Role pro nového spolupracovníka",
-        "notApplied": "GitHub ponechal stávající roli ({{effective}}). Tvůrce repozitáře nelze snížit pod úroveň správce. Požádejte studenta, aby si sám snížil přístup, nebo převeďte vlastnictví repozitáře.",
+        "notApplied": "GitHub zachoval stávající roli ({{effective}}). Stále platí vyšší oprávnění: role vlastníka organizace nebo tvůrce repozitáře, případně oprávnění týmu či základní oprávnění. Odeberte toto oprávnění nebo repozitář převeďte a poté roli nastavte znovu.",
         "removeUser": "Odebrat {{username}}",
         "roleFor": "Role pro {{username}}",
         "save": "Aktualizovat přístup",
@@ -3648,7 +3668,9 @@
         "saved": "Přístup aktualizován.",
         "studentBadge": "Student",
         "title": "Spravovat přístup k repozitáři",
-        "viewRepoNamed": "Zobrazit repozitář {{name}}"
+        "viewRepoNamed": "Zobrazit repozitář {{name}}",
+        "notAppliedMembers": "GitHub zachoval stávající roli pro {{members}}. Stále platí vyšší oprávnění: role vlastníka organizace nebo tvůrce repozitáře, případně oprávnění týmu či základní oprávnění. Odeberte toto oprávnění nebo repozitář převeďte a poté roli nastavte znovu.",
+        "teamMissing": "Tým této skupiny nebyl nalezen, takže tento repozitář nebyl změněn. Znovu načtěte stránku a zkuste to znovu."
       }
     },
     "groupTeamMembers": {
